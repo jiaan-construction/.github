@@ -2,7 +2,7 @@
 <p align="center">
   <b>Tower crane operators for Singapore construction sites</b><br>
   新加坡塔吊司机供应<br>
-  <sub>UEN 202204260G · Singapore · Since 2022 · bizSAFE Level 3 · BCA CR01 · SLOTS CS08</sub>
+  <sub>UEN 202204260G · Singapore · Since 2022 · bizSAFE Level 3 (expired 22 Oct 2026) · BCA CR01 · SLOTS CS08</sub>
 </p>
 
 ---
