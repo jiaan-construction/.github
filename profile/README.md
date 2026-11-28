@@ -2,7 +2,7 @@
 <p align="center">
   <b>Tower crane operators for Singapore construction sites</b><br>
   新加坡塔吊司机供应<br>
-  <sub>UEN 202204260G · Singapore · Since 2022 · bizSAFE Level 3 (expired 22 Oct 2026) · BCA CR01 · SLOTS CS08</sub>
+  <sub>UEN 202204260G · Singapore · Since 2022</sub>
 </p>
 
 ---
@@ -11,15 +11,15 @@ We put MOM-registered tower crane operators on site and keep them there — day 
 
 On most of our projects the cranes belong to the main contractor. We are not a plant hire company. What we bring is the crew, the shift cover, and the compliance paperwork.
 
-**Since February 2022: 24 project sites · 14 main contractors · 14 of those sites are with contractors who came back to us.**
+See our [dated project track record](https://jiaan-construction.github.io/company-profile/#track) for project figures and status.
 
 ---
 
 ### 📄 For main contractors
 
-**[company-profile](https://github.com/jiaan-construction/company-profile)** — company profile ([English](https://github.com/jiaan-construction/company-profile/blob/main/Company-Profile-EN.md) · [中文](https://github.com/jiaan-construction/company-profile/blob/main/公司简介_中文.md)), [project track record](https://github.com/jiaan-construction/company-profile/blob/main/Track-Record.md), and [registrations & insurance](https://github.com/jiaan-construction/company-profile/blob/main/Certifications.md).
+**[company-profile](https://github.com/jiaan-construction/company-profile)** — company profile ([English](https://github.com/jiaan-construction/company-profile/blob/main/Company-Profile-EN.md) · [中文](https://github.com/jiaan-construction/company-profile/blob/main/公司简介_中文.md)), [project track record](https://github.com/jiaan-construction/company-profile/blob/main/Track-Record.md), and registrations & insurance ([English](https://jiaan-construction.github.io/company-profile/#certs) · [中文](https://jiaan-construction.github.io/company-profile/?lang=zh#certs)).
 
-Certificate copies are available on request. If you are pre-qualifying us as a vendor, everything you normally ask for is in that repository, and what we don't hold is stated plainly rather than left blank.
+Certificate copies are available on request.
 
 ### 🦺 For our crew
 
